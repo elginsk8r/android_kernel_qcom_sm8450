@@ -76,6 +76,13 @@ config AVATRN_DTB
         help
                 Only include Motorola Avatrn device specific DTB.
 
+config EQS_DTB
+	depends on MMI_DEVICE_DTBS
+	default n
+	bool "Motorola Mobility OneLi Device DTB"
+	help
+		Only include Motorola EQS device specific DTB.
+
 config SPS
 	tristate "SPS support"
 	select GENERIC_ALLOCATOR
