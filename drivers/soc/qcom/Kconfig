@@ -90,6 +90,13 @@ config BRONCO_DTB
         help
                 Only include Motorola EQS device specific DTB.
 
+config ZEEKR_DTB
+	depends on MMI_DEVICE_DTBS
+	default n
+	bool "Motorola Mobility ZEEKR Device DTB"
+	help
+		Only include Motorola ZEEKR device specific DTB.
+
 config SPS
 	tristate "SPS support"
 	select GENERIC_ALLOCATOR
