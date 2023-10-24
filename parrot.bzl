@@ -234,6 +234,7 @@ def define_parrot():
         "drivers/usb/phy/phy-qcom-emu.ko",
         "drivers/usb/redriver/nb7vpq904m.ko",
         "drivers/usb/redriver/redriver.ko",
+        "drivers/usb/redriver/ps5169.ko",
         "drivers/usb/typec/ucsi/ucsi_qti_glink.ko",
         "drivers/video/backlight/qcom-spmi-wled.ko",
         "drivers/virt/gunyah/gh_ctrl.ko",
