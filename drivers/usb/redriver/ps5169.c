@@ -770,7 +770,7 @@ void usb_redriver_config_dp_eq(struct usb_redriver *r)
 		container_of(r, struct ps5169_redriver, r);
 
 	if (IS_ERR_OR_NULL(ps5169))
-		return -EINVAL;
+		return;
 
 	if (ps5169->config_dp_eq) {
 		ps5169_redriver_write_reg_bits(ps5169, 0x52, 0x00, 0xff);
